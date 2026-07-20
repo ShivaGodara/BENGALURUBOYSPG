@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react';
-import { MessageCircle, Menu, X } from 'lucide-react';
+import { MessageCircle, Phone, Menu, X } from 'lucide-react';
 import Wordmark from './ui/Wordmark';
 import { openWhatsApp } from '../utils/whatsapp';
+import { property } from '../data/property';
+
+const TEL_HREF = `tel:${property.phone.replace(/\s/g, '')}`;
 
 const LINKS = [
   { href: '#rooms', label: 'Rooms' },
@@ -51,6 +54,17 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-3">
+          {/* Number spelled out where there's room; icon-only in the md–lg
+              squeeze, where the nav links and WhatsApp already fill the bar. */}
+          <a
+            href={TEL_HREF}
+            aria-label={`Call ${property.phone}`}
+            className="btn-ghost hidden px-3 md:inline-flex lg:px-4"
+          >
+            <Phone size={15} aria-hidden="true" />
+            <span className="hidden lg:inline">{property.phone}</span>
+          </a>
+
           <button
             type="button"
             onClick={() => openWhatsApp('general')}
@@ -87,6 +101,16 @@ export default function Navbar() {
                 </a>
               </li>
             ))}
+            <li className="border-t border-hairline pt-3">
+              <a
+                href={TEL_HREF}
+                onClick={() => setOpen(false)}
+                className="flex items-center gap-2.5 py-3 font-mono text-[12px] uppercase tracking-[0.18em] text-ink"
+              >
+                <Phone size={14} aria-hidden="true" />
+                {property.phone}
+              </a>
+            </li>
           </ul>
         </div>
       )}
