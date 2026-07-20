@@ -13,7 +13,7 @@ export default function Wordmark({ className = '', tone = 'light' }) {
       <span
         className={`font-display text-[15px] font-bold uppercase leading-none tracking-[-0.02em] ${textColor}`}
       >
-        Bangaluru Boys PG
+        Bengaluruboys PG
       </span>
     </span>
   );

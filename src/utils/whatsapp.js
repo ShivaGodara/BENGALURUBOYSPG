@@ -9,8 +9,8 @@
 export const WHATSAPP_NUMBER = '918088130029';
 
 export const waMessages = {
-  general: "Hi, I'd like to know more about Bangaluru Boys PG.",
-  tour: "Hi, I'd like to book a tour of Bangaluru Boys PG.",
+  general: "Hi, I'd like to know more about Bengaluruboys PG.",
+  tour: "Hi, I'd like to book a tour of Bengaluruboys PG.",
   room_double: "Hi, I'm interested in the Double Sharing room.",
   room_triple: "Hi, I'm interested in the Triple Sharing room.",
   pricing: 'Hi, could you share the current pricing and what’s included?',

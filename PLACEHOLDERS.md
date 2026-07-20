@@ -36,7 +36,7 @@ the entrance.
 | 2 | Same number again (used in footer/schema) | `src/data/property.js` → `whatsapp` | ☐ |
 | 3 | Phone number, display format | `src/data/property.js` → `phone` | ☐ |
 | 4 | Phone number in JSON-LD | `index.html` → `"telephone"` | ☐ |
-| 5 | Instagram `@bengaluru_boys_studio` — note "bengaluru", not "bangaluru" | `src/data/property.js` → `instagram`, `instagramUrl` | ☑ |
+| 5 | Instagram `@bengaluru_boys_studio` | `src/data/property.js` → `instagram`, `instagramUrl` | ☑ |
 
 > Items 1 and 2 are two separate constants by design — the utility must not import
 > the data file. Change both, or WhatsApp links point somewhere else than the footer.

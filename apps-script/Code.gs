@@ -1,5 +1,5 @@
 /**
- * Lead capture for Bangaluru Boys PG.
+ * Lead capture for Bengaluruboys PG.
  *
  * Receives the hero form POST and appends a row to the Sheet this script is
  * bound to. Lives in the repo so it is reviewable and versioned — the copy that
@@ -74,7 +74,7 @@ function doPost(e) {
  * set to "Anyone with Google account" and real submissions are being dropped.
  */
 function doGet() {
-  return json({ ok: true, service: 'bangaluru-boys-pg lead capture' });
+  return json({ ok: true, service: 'bengaluru-boys-pg lead capture' });
 }
 
 function ensureHeaders(sheet) {

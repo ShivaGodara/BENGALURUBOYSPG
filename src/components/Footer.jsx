@@ -18,7 +18,7 @@ export default function Footer() {
           <div>
             <Wordmark tone="dark" />
             <p className="mt-5 max-w-xs text-[14px] leading-relaxed text-ink-inverse/70">
-              Bangaluru Boys PG — for Alliance University students.
+              Bengaluruboys PG — for Alliance University students.
             </p>
           </div>
 
@@ -81,7 +81,7 @@ export default function Footer() {
 
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-inverse/50">
-            © {new Date().getFullYear()} Bangaluru Boys PG. All rights reserved.
+            © {new Date().getFullYear()} Bengaluruboys PG. All rights reserved.
           </p>
           <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-inverse/50">
             Anekal · Bangalore · Boys only

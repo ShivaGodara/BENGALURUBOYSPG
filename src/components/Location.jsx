@@ -18,7 +18,7 @@ export default function Location() {
           <Reveal>
             <div className="relative">
               <iframe
-                title="Map showing Bangaluru Boys PG, beside Alliance University Central Campus, Anekal"
+                title="Map showing Bengaluruboys PG, beside Alliance University Central Campus, Anekal"
                 src={property.mapEmbedUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

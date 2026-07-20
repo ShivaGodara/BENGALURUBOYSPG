@@ -36,7 +36,7 @@ export default function Navbar() {
         aria-label="Primary"
         className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10"
       >
-        <a href="#top" className="shrink-0" aria-label="Bangaluru Boys PG, back to top">
+        <a href="#top" className="shrink-0" aria-label="Bengaluruboys PG, back to top">
           <Wordmark />
         </a>
 

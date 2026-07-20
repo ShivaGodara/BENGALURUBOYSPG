@@ -17,7 +17,7 @@ export default function Standard() {
         <SectionNumber number="05" label="The standard" />
 
         <h2 className="display-lg max-w-3xl text-[clamp(1.9rem,4.2vw,2.9rem)] text-ink">
-          The Bangaluru Boys PG standard
+          The Bengaluruboys PG standard
         </h2>
 
         <p className="mt-5 max-w-measure text-[15px] leading-relaxed text-ink-muted">
@@ -35,7 +35,7 @@ export default function Standard() {
               Typical PG
             </span>
             <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent-ink">
-              Bangaluru Boys PG
+              Bengaluruboys PG
             </span>
           </div>
 
@@ -67,7 +67,7 @@ export default function Standard() {
                     <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-accent-ink md:hidden">
                       Here —{' '}
                     </span>
-                    {row.bangaluruBoysPG}
+                    {row.bengaluruBoysPG}
                   </p>
                 </div>
               </li>

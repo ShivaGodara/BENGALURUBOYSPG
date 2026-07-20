@@ -1,6 +1,6 @@
-# Bangaluru Boys PG
+# Bengaluruboys PG
 
-Single-page lead-generation site for Bangaluru Boys PG — a boys-only premium
+Single-page lead-generation site for Bengaluruboys PG — a boys-only premium
 residence two minutes on foot from Alliance University Central Campus, Anekal,
 Bangalore.
 
@@ -43,7 +43,7 @@ every extra field costs completions, and both are easier to ask on WhatsApp once
 someone has replied. The notes placeholder invites them if the visitor wants to
 volunteer them up front.
 
-**1. Create the sheet.** New Google Sheet, name it e.g. `Bangaluru Boys PG — Leads`.
+**1. Create the sheet.** New Google Sheet, name it e.g. `Bengaluruboys PG — Leads`.
 Add this header row exactly:
 
 ```

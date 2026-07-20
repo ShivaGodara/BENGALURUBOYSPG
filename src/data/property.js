@@ -10,7 +10,7 @@
  */
 
 export const property = {
-  name: 'Bangaluru Boys PG',
+  name: 'Bengaluruboys PG',
   tagline: 'For Alliance University students.',
 
   taglineLong:
@@ -29,8 +29,8 @@ export const property = {
   // src/utils/whatsapp.js
   whatsapp: '918088130029',
 
-  // Note the spelling: the handle is "bengaluru", the residence name is
-  // "Bangaluru". That mismatch is intentional — keep them as they are.
+  // The handle keeps the words separated by an underscore; the residence name
+  // closes them up ("Bengaluruboys"). Both spell "Bengaluru" the same way.
   instagram: '@bengaluru_boys_studio',
   instagramUrl: 'https://instagram.com/bengaluru_boys_studio',
 
@@ -96,32 +96,32 @@ export const property = {
     {
       axis: 'Housekeeping',
       typical: 'Twice a week, common areas only',
-      bangaluruBoysPG: 'Daily, rooms and common areas, bathrooms twice daily',
+      bengaluruBoysPG: 'Daily, rooms and common areas, bathrooms twice daily',
     },
     {
       axis: 'Meals',
       typical: 'Two meals, fixed menu, portions sized down',
-      bangaluruBoysPG: '4 meals a day, rotating multi-cuisine menu, college-sized portions',
+      bengaluruBoysPG: '4 meals a day, rotating multi-cuisine menu, college-sized portions',
     },
     {
       axis: 'Security',
       typical: 'A gate, a register, a guard on some shifts',
-      bangaluruBoysPG: '24/7 CCTV on entries and corridors, on-site manager round the clock',
+      bengaluruBoysPG: '24/7 CCTV on entries and corridors, on-site manager round the clock',
     },
     {
       axis: 'Power backup',
       typical: 'Corridor lights only, if that',
-      bangaluruBoysPG: 'Rooms, corridors, Wi-Fi and study-desk outlets stay live through outages',
+      bengaluruBoysPG: 'Rooms, corridors, Wi-Fi and study-desk outlets stay live through outages',
     },
     {
       axis: 'Gaming and fitness',
       typical: 'Neither. A TV in the hall',
-      bangaluruBoysPG: 'In-house gym and a dedicated gaming lounge on a posted schedule',
+      bengaluruBoysPG: 'In-house gym and a dedicated gaming lounge on a posted schedule',
     },
     {
       axis: 'Common areas',
       typical: 'A corridor with plastic chairs',
-      bangaluruBoysPG: 'A chill lounge built to be used, plus a private balcony on every room',
+      bengaluruBoysPG: 'A chill lounge built to be used, plus a private balcony on every room',
     },
   ],
 
@@ -164,7 +164,7 @@ export const property = {
         {
           src: '/images/room-double-landscape.jpg',
           caption: 'DOUBLE SHARING',
-          alt: 'Double sharing room at Bangaluru Boys PG: two beds, two desks, wardrobes, balcony door and attached bathroom',
+          alt: 'Double sharing room at Bengaluruboys PG: two beds, two desks, wardrobes, balcony door and attached bathroom',
           ratio: '3/2',
         },
       ],
@@ -189,7 +189,7 @@ export const property = {
         {
           src: '/images/room-triple-landscape.jpg',
           caption: 'TRIPLE SHARING',
-          alt: 'Triple sharing room at Bangaluru Boys PG: three beds, three desks, wardrobes, balcony door and attached bathroom',
+          alt: 'Triple sharing room at Bengaluruboys PG: three beds, three desks, wardrobes, balcony door and attached bathroom',
           ratio: '3/2',
         },
       ],
@@ -269,37 +269,37 @@ export const property = {
     {
       src: '/images/gym-landscape.jpg',
       caption: 'IN-HOUSE GYM',
-      alt: 'The in-house gym at Bangaluru Boys PG: free weights, benches and cardio machines',
+      alt: 'The in-house gym at Bengaluruboys PG: free weights, benches and cardio machines',
       ratio: '3/2',
     },
     {
       src: '/images/balcony-portrait.jpg',
       caption: 'PRIVATE BALCONY',
-      alt: 'The private balcony attached to a room at Bangaluru Boys PG',
+      alt: 'The private balcony attached to a room at Bengaluruboys PG',
       ratio: '4/5',
     },
     {
       src: '/images/dining-portrait.jpg',
       caption: 'DINING HALL',
-      alt: 'The dining hall at Bangaluru Boys PG, where four meals a day are served',
+      alt: 'The dining hall at Bengaluruboys PG, where four meals a day are served',
       ratio: '4/5',
     },
     {
       src: '/images/gaming-landscape.jpg',
       caption: 'GAMING LOUNGE',
-      alt: 'The dedicated gaming lounge at Bangaluru Boys PG',
+      alt: 'The dedicated gaming lounge at Bengaluruboys PG',
       ratio: '3/2',
     },
     {
       src: '/images/corridor-portrait.jpg',
       caption: 'CORRIDOR',
-      alt: 'A residential corridor at Bangaluru Boys PG',
+      alt: 'A residential corridor at Bengaluruboys PG',
       ratio: '4/5',
     },
     {
       src: '/images/gym-portrait.jpg',
       caption: 'IN-HOUSE GYM',
-      alt: 'Cardio machines and weight benches in the gym at Bangaluru Boys PG',
+      alt: 'Cardio machines and weight benches in the gym at Bengaluruboys PG',
       ratio: '4/5',
     },
   ],
@@ -310,8 +310,8 @@ export const property = {
   // and re-confirm with the owner before changing any of them.
   faqs: [
     {
-      q: 'Where exactly is Bangaluru Boys PG, and how close is it to Alliance University?',
-      a: "Bangaluru Boys PG is in Anekal, two minutes on foot from the gate of Alliance University's Central Campus. The nearest supermarket is a 5-minute walk. The nearest hospital is 1 km away. Full address in the location section above.",
+      q: 'Where exactly is Bengaluruboys PG, and how close is it to Alliance University?',
+      a: "Bengaluruboys PG is in Anekal, two minutes on foot from the gate of Alliance University's Central Campus. The nearest supermarket is a 5-minute walk. The nearest hospital is 1 km away. Full address in the location section above.",
     },
     {
       q: "What's the meal plan, and how is the kitchen run?",
@@ -339,10 +339,10 @@ export const property = {
     },
     {
       q: 'Can parents visit unannounced?',
-      a: 'Yes. Bangaluru Boys PG has an open-door policy for parents — visit any time, no prior notice needed. Bring ID at the gate.',
+      a: 'Yes. Bengaluruboys PG has an open-door policy for parents — visit any time, no prior notice needed. Bring ID at the gate.',
     },
     {
-      q: 'What makes Bangaluru Boys PG different from the other PGs near Alliance?',
+      q: 'What makes Bengaluruboys PG different from the other PGs near Alliance?',
       a: 'Three things: the location (two minutes on foot to Central Campus — no shuttle required), the operational standard (daily housekeeping, four meals, on-site manager, response-time SLA on maintenance), and the amenities designed around what students actually do (private balcony per room, in-house gym, dedicated gaming lounge, study desk per resident).',
     },
   ],
