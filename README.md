@@ -110,8 +110,8 @@ and a shared secret are possible.
 
 ## Meta Pixel
 
-Replace `PLACEHOLDER_PIXEL_ID` in `index.html`. It appears **twice** — in
-`fbq('init', ...)` and in the `<noscript>` fallback image URL. Both.
+Pixel ID `1784011829466919` (Bangaluru Boys PG Pixel) is set in `index.html` — in
+`fbq('init', ...)` and in the `<noscript>` fallback image URL.
 
 Three events fire:
 
